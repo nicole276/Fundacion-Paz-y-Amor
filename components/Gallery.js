@@ -12,7 +12,7 @@ export default function Gallery() {
     <div className="gallery">
       {FUNDACION.galeria.map((g, i) => (
         <Reveal key={g.texto} className="gph" style={{ background: GRADS[i % 3] }}>
-          <svg viewBox="0 0 24 24"><use href={`#${g.icon}`} /></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href={`#${g.icon}`} /></svg>
           <span>{g.texto}</span>
         </Reveal>
       ))}

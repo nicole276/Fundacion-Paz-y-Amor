@@ -9,9 +9,9 @@ export default function WhatsAppFab() {
       href={waLink('Hola, tengo una pregunta para la Fundación Paz y Amor.')}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Escríbenos por WhatsApp"
+      aria-label="Escríbenos por WhatsApp a la Fundación Paz y Amor"
     >
-      <svg viewBox="0 0 24 24" width="26" height="26"><use href="#ic-wa" /></svg>
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><use href="#ic-wa" /></svg>
     </a>
   );
 }

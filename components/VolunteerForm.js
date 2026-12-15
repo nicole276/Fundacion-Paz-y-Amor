@@ -37,7 +37,7 @@ export default function VolunteerForm() {
         <textarea name="mensaje" rows={3} placeholder="Disponibilidad, experiencia, lo que quieras contarnos…" />
       </label>
       <button className="btn" type="submit">
-        <svg viewBox="0 0 24 24" width="18" height="18"><use href="#ic-wa" /></svg>Enviar por WhatsApp
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><use href="#ic-wa" /></svg>Enviar por WhatsApp
       </button>
     </form>
   );

@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 /* Envuelve cualquier bloque y lo anima al entrar en pantalla (clase .rv / .in definida en globals.css) */
-export default function Reveal({ as: Tag = 'div', className = '', children, ...rest }) {
+export default function Reveal({ as: Tag = 'div', className = '', delay = 0, style, children, ...rest }) {
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
 
@@ -18,7 +18,12 @@ export default function Reveal({ as: Tag = 'div', className = '', children, ...r
   }, []);
 
   return (
-    <Tag ref={ref} className={`rv ${inView ? 'in' : ''} ${className}`.trim()} {...rest}>
+    <Tag
+      ref={ref}
+      className={`rv ${inView ? 'in' : ''} ${className}`.trim()}
+      style={{ ...style, ...(delay ? { transitionDelay: `${delay}ms` } : null) }}
+      {...rest}
+    >
       {children}
     </Tag>
   );
