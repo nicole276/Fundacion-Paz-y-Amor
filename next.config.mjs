@@ -6,6 +6,8 @@ const nextConfig = {
   basePath: '/Fundacion-Paz-y-Amor',
   // Genera `index.html` por ruta para que GitHub Pages lo sirva correctamente
   trailingSlash: true,
+  // Oculta el indicador de desarrollo en la esquina
+  devIndicators: false,
 };
 
 export default nextConfig;

@@ -25,7 +25,7 @@ export const metadata = {
   description: siteDescription,
   keywords: ['fundación', 'hogar geriátrico', 'adultos mayores', 'voluntariado', 'viajes solidarios', 'cuidadores en casa'],
   icons: {
-    icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
+    icon: [{ url: '/Fundacion-Paz-y-Amor/favicon.ico', type: 'image/x-icon' }],
   },
   openGraph: {
     title: 'Fundación Paz y Amor',
