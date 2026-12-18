@@ -7,9 +7,9 @@ const LINKS = [
   ['/quienes-somos', 'Quiénes somos'],
   ['/actividades', 'Actividades'],
   ['/viajes', 'Viajes'],
-  ['#cuidadores', 'Cuidadores'],
-  ['#galeria', 'Galería'],
-  ['#voluntariado', 'Voluntariado'],
+  ['/cuidadores', 'Cuidadores'],
+  ['/galeria', 'Galería'],
+  ['/voluntariado', 'Voluntariado'],
 ];
 
 export default function Header() {
@@ -34,7 +34,6 @@ export default function Header() {
   }, [open]);
 
   const close = () => setOpen(false);
-  const hrefFor = (href) => (href.startsWith('#') && !isHome ? `/${href}` : href);
 
   return (
     <header id="top" className={scrolled ? 'scrolled' : ''}>
@@ -50,7 +49,7 @@ export default function Header() {
         {LINKS.map(([href, label]) => (
           <Link
             key={href}
-            href={hrefFor(href)}
+            href={href}
             onClick={close}
             aria-current={pathname === href ? 'page' : undefined}
           >

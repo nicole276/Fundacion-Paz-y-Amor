@@ -2,9 +2,8 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Reveal from '@/components/Reveal';
 import Stats from '@/components/Stats';
-import CareButton from '@/components/CareButton';
 import Gallery from '@/components/Gallery';
-import VolunteerForm from '@/components/VolunteerForm';
+import Trips from '@/components/Trips';
 import ContactGrid from '@/components/ContactGrid';
 import WhatsAppFab from '@/components/WhatsAppFab';
 import AnimatedTitle from '@/components/AnimatedTitle';
@@ -38,59 +37,41 @@ export default function Home() {
           <div className="scrollHint" aria-hidden="true"><i /><span>desliza</span></div>
         </section>
 
-        <section id="cuidadores" className="sec alt">
-          <div className="wrap two rev">
-            <Reveal as="div" className="colCard">
-              <div className="careCard">
-                <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" focusable="false"><use href="#ic-nurse" /></svg>
-                <h3>Cuidadores en casa</h3>
-                <p>
-                  Personal capacitado en atención al adulto mayor, acompañamiento, higiene, administración de
-                  medicamentos y actividades de estimulación, en la comodidad del hogar de tu familia.
-                </p>
-                <ul>
-                  <li>Visitas por horas o acompañamiento 24 horas</li>
-                  <li>Personal con formación en cuidado del adulto mayor</li>
-                  <li>Seguimiento y comunicación constante con la familia</li>
-                </ul>
-              </div>
-            </Reveal>
-            <div className="colText">
-              <Reveal as="p" className="eyebrow">Servicio de cuidadores</Reveal>
-              <Reveal as="h2">Cuidado profesional, <em>sin salir de casa</em></Reveal>
-              <Reveal as="p" className="p">
-                Sabemos que no toda familia puede trasladar a su ser querido a un hogar geriátrico. Por eso llevamos
-                nuestra experiencia en cuidado del adulto mayor hasta la casa de tu familia, con personal capacitado y
-                acompañamiento cercano.
-              </Reveal>
-              <Reveal as="div" className="row">
-                <CareButton />
-              </Reveal>
-            </div>
-          </div>
-        </section>
-
         <section id="galeria" className="sec">
           <div className="wrap">
-            <Reveal as="p" className="eyebrow">Galería</Reveal>
-            <Reveal as="h2">Momentos que <em>contamos con cariño</em></Reveal>
-            <Reveal as="p" className="p lim">
-              Estas son ilustraciones de muestra: aquí irán las fotos reales de nuestros abuelos, actividades y viajes.
+            <Reveal as="p" className="eyebrow" delay={0}>Galería</Reveal>
+            <Reveal as="h2" delay={70}>Momentos que <em>contamos con cariño</em></Reveal>
+            <Reveal as="p" className="p lim" delay={140}>
+              Un vistazo a la vida diaria de nuestro hogar: celebraciones, actividades y encuentros con la comunidad.
             </Reveal>
-            <Gallery />
+            <Reveal as="div" delay={210}>
+              <Gallery limit={6} />
+            </Reveal>
+            <Reveal as="div" className="row" delay={280}>
+              <Link className="btn" href="/galeria">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><use href="#ic-heart" /></svg>
+                Ver galería completa
+              </Link>
+            </Reveal>
           </div>
         </section>
 
-        <section id="voluntariado" className="sec alt">
-          <div className="wrap narrow">
-            <Reveal as="p" className="eyebrow">Voluntariado</Reveal>
-            <Reveal as="h2">Dona tu <em>tiempo y cariño</em></Reveal>
-            <Reveal as="p" className="p">
-              Cuéntanos cómo quieres ayudar y te contactaremos. Al enviar, se abrirá un mensaje de WhatsApp con tus
-              datos listo para enviarnos.
+        <section id="viajes" className="sec alt">
+          <div className="wrap">
+            <Reveal as="p" className="eyebrow" delay={0}>Turismo solidario</Reveal>
+            <Reveal as="h2" delay={70}>Viaja con nosotros, <em>a precio justo</em></Reveal>
+            <Reveal as="p" className="p lim" delay={140}>
+              Planes con precios accesibles y hospedaje tipo casita, pensados para familias y grupos. Parte de lo
+              recaudado apoya directamente a la fundación.
             </Reveal>
-            <Reveal as="div">
-              <VolunteerForm />
+            <Reveal as="div" delay={210}>
+              <Trips limit={6} />
+            </Reveal>
+            <Reveal as="div" className="row" delay={420}>
+              <Link className="btn" href="/viajes">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><use href="#ic-leaf" /></svg>
+                Ver todos los viajes
+              </Link>
             </Reveal>
           </div>
         </section>

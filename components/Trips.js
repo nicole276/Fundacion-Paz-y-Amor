@@ -1,10 +1,12 @@
 import Reveal from './Reveal';
 import { FUNDACION, waLink } from '@/lib/data';
 
-export default function Trips() {
+export default function Trips({ limit }) {
+  const items = Number.isInteger(limit) ? FUNDACION.viajes.slice(0, limit) : FUNDACION.viajes;
+
   return (
     <div className="tripGrid">
-      {FUNDACION.viajes.map((v, i) => (
+      {items.map((v, i) => (
         <Reveal key={v.nombre} className="trip" delay={180 + i * 90}>
           <div
             className="pic"
